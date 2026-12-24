@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:14:41.681Z",
+  "updatedAt": "2026-12-24T12:43:58.448Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -91,6 +91,11 @@
           "type": "WATCH_VIDEO"
         },
         {
+          "id": "1554250694930858026",
+          "name": "Fios Fast Flight",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
           "id": "1567922849824636928",
           "name": "Gifts They'll Love",
           "type": "WATCH_VIDEO"
@@ -101,19 +106,9 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1552904833634275410",
-          "name": "Greatness is building",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1582404952922394685",
           "name": "Hero Wars: Alliance Mobile",
           "type": "WATCH_VIDEO_ON_MOBILE"
-        },
-        {
-          "id": "1554220099647438989",
-          "name": "Licántropo",
-          "type": "ACHIEVEMENT_IN_ACTIVITY"
         },
         {
           "id": "1579454049328037958",
@@ -171,11 +166,6 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1583360027899723968",
-          "name": "The Exorcist: Martyrs Trailer",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1582445002368356434",
           "name": "The Exorcist: Martyrs: Trailer",
           "type": "WATCH_VIDEO"
@@ -186,49 +176,9 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1557484045179428934",
-          "name": "Werwulf",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1557481546842112011",
-          "name": "Werwulf",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1552778618176806923",
           "name": "Werwulf",
           "type": "ACHIEVEMENT_IN_ACTIVITY"
-        },
-        {
-          "id": "1554262431755272213",
-          "name": "Werwulf",
-          "type": "ACHIEVEMENT_IN_ACTIVITY"
-        },
-        {
-          "id": "1554211211590238290",
-          "name": "Werwulf",
-          "type": "ACHIEVEMENT_IN_ACTIVITY"
-        },
-        {
-          "id": "1572831154984190133",
-          "name": "Werwulf",
-          "type": "ACHIEVEMENT_IN_ACTIVITY"
-        },
-        {
-          "id": "1554216000533041213",
-          "name": "WERWULF",
-          "type": "ACHIEVEMENT_IN_ACTIVITY"
-        },
-        {
-          "id": "1554260155875459134",
-          "name": "WERWULF",
-          "type": "ACHIEVEMENT_IN_ACTIVITY"
-        },
-        {
-          "id": "1554261273770725496",
-          "name": "WERWULF",
-          "type": "WATCH_VIDEO"
         },
         {
           "id": "1557482550908289166",
@@ -292,6 +242,11 @@
           "type": "PLAY_ON_DESKTOP"
         },
         {
+          "id": "1552904833634275410",
+          "name": "Greatness is building",
+          "type": "WATCH_VIDEO"
+        },
+        {
           "id": "1582400868802756688",
           "name": "Invokers: Titan Legacy",
           "type": "PLAY_ON_DESKTOP"
@@ -342,6 +297,11 @@
           "type": "WATCH_VIDEO"
         },
         {
+          "id": "1193992107035983872",
+          "name": "Sky Runners V2",
+          "type": "STREAM_ON_DESKTOP"
+        },
+        {
           "id": "1580333474475409611",
           "name": "STRANGER THAN HEAVEN Prologue Demo",
           "type": "PLAY_ON_XBOX"
@@ -350,6 +310,11 @@
           "id": "1582462618285645884",
           "name": "STRANGER THAN HEAVEN Prologue Demo Trailer",
           "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1223393873447878656",
+          "name": "Tiered Rewards V2",
+          "type": "PLAY_ON_DESKTOP"
         },
         {
           "id": "1582767855588610139",
@@ -371,17 +336,50 @@
     "GB": {
       "name": "United Kingdom",
       "flag": "🇬🇧",
-      "quests": []
+      "quests": [
+        {
+          "id": "1554211211590238290",
+          "name": "Werwulf",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1554212328608899195",
+          "name": "WERWULF",
+          "type": "WATCH_VIDEO"
+        }
+      ]
     },
     "DE": {
       "name": "Germany",
       "flag": "🇩🇪",
-      "quests": []
+      "quests": [
+        {
+          "id": "1554216000533041213",
+          "name": "WERWULF",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        }
+      ]
     },
     "CA": {
       "name": "Canada",
       "flag": "🇨🇦",
-      "quests": []
+      "quests": [
+        {
+          "id": "1583360027899723968",
+          "name": "The Exorcist: Martyrs Trailer",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1572831154984190133",
+          "name": "Werwulf",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1557484045179428934",
+          "name": "Werwulf",
+          "type": "WATCH_VIDEO"
+        }
+      ]
     },
     "FR": {
       "name": "France",
@@ -391,12 +389,29 @@
     "ES": {
       "name": "Spain",
       "flag": "🇪🇸",
-      "quests": []
+      "quests": [
+        {
+          "id": "1554220099647438989",
+          "name": "Licántropo",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        }
+      ]
     },
     "IT": {
       "name": "Italy",
       "flag": "🇮🇹",
-      "quests": []
+      "quests": [
+        {
+          "id": "1554262431755272213",
+          "name": "Werwulf",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1557481546842112011",
+          "name": "Werwulf",
+          "type": "WATCH_VIDEO"
+        }
+      ]
     },
     "PL": {
       "name": "Poland",
@@ -411,7 +426,18 @@
     "MX": {
       "name": "Mexico",
       "flag": "🇲🇽",
-      "quests": []
+      "quests": [
+        {
+          "id": "1554260155875459134",
+          "name": "WERWULF",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1554261273770725496",
+          "name": "WERWULF",
+          "type": "WATCH_VIDEO"
+        }
+      ]
     },
     "TH": {
       "name": "Thailand",

@@ -39,6 +39,8 @@ const US_URL =
   process.env.QUESTS_US_URL ||
   "https://raw.githubusercontent.com/ComunidadeEscoteiros/discord-api-tracker/refs/heads/main/user-quests-us.json";
 const REGIONAL_API_URL = process.env.REGIONAL_API_URL || "";
+const DISCORDQUEST_API_URL =
+  process.env.DISCORDQUEST_API_URL || "https://api.discordquest.com/api/quests";
 const GLOBAL_URL =
   process.env.QUESTS_GLOBAL_URL ||
   "https://raw.githubusercontent.com/ComunidadeEscoteiros/discord-api-tracker/refs/heads/main/quest.json";
@@ -113,6 +115,61 @@ function extractQuests(raw, now) {
   return [...byId.values()].sort((a, b) => a.name.localeCompare(b.name));
 }
 
+/*
+ * api.discordquest.com entries carry no explicit region field; regional
+ * variants are inferred from the application/CTA link (country TLD or
+ * locale path like /en-us/) and, failing that, the quest-name language.
+ * Anything unresolved stays GLOBAL. Inference is best-effort by design.
+ */
+const TLD_COUNTRY = {
+  mx: "MX", ca: "CA", es: "ES", de: "DE", fr: "FR", it: "IT",
+  pl: "PL", id: "ID", th: "TH", uk: "GB", br: "BR", au: "AU",
+  jp: "JP", kr: "KR", nl: "NL", pt: "PT", tr: "TR", ar: "AR",
+  cl: "CL", co: "CO", pe: "PE", ph: "PH", vn: "VN", in: "IN",
+};
+
+function inferRegion(cfg) {
+  const link = cfg.application?.link || cfg.cta_config?.link || "";
+  try {
+    const url = new URL(link);
+    const locale = url.pathname.match(/\/([a-z]{2})-([a-z]{2})(\/|$)/i);
+    if (locale) return locale[2].toUpperCase();
+    const parts = url.hostname.toLowerCase().split(".");
+    const tld = parts[parts.length - 1];
+    if (TLD_COUNTRY[tld]) return TLD_COUNTRY[tld];
+    if (parts.length >= 3 && TLD_COUNTRY[parts[parts.length - 2]]) {
+      return TLD_COUNTRY[parts[parts.length - 2]];
+    }
+  } catch {}
+  const name = `${cfg.messages?.quest_name || ""} ${cfg.messages?.game_title || ""}`;
+  if (/[가-힣]/.test(name)) return "KR";
+  if (/[぀-ゟ゠-ヿ]/.test(name)) return "JP";
+  if (/[一-鿿]/.test(name)) return "CN";
+  if (/[Ѐ-ӿ]/.test(name)) return "RU";
+  if (/[؀-ۿ]/.test(name)) return "AR";
+  if (/[ก-๛]/.test(name)) return "TH";
+  return "GLOBAL";
+}
+
+function extractRegionalQuests(raw, now) {
+  const list = Array.isArray(raw) ? raw : Array.isArray(raw?.quests) ? raw.quests : [];
+  const byRegion = new Map();
+  const seen = new Set();
+  for (const entry of list) {
+    const cfg = questConfig(entry);
+    const quest = normalizeQuest(entry, now);
+    if (!cfg || !quest || seen.has(quest.id)) continue;
+    seen.add(quest.id);
+    const region = inferRegion(cfg);
+    if (!byRegion.has(region)) byRegion.set(region, []);
+    byRegion.get(region).push(quest);
+  }
+  for (const quests of byRegion.values()) {
+    quests.sort((a, b) => a.name.localeCompare(b.name));
+  }
+  return byRegion;
+}
+
 async function fetchJson(url, label) {
   const resp = await fetch(url, {
     headers: { accept: "application/json", "user-agent": "awake-quests-feed" },
@@ -131,9 +188,10 @@ function readCurrent() {
 
 async function main() {
   const now = Date.now();
-  const [usResult, globalResult] = await Promise.allSettled([
+  const [usResult, globalResult, discordQuestResult] = await Promise.allSettled([
     fetchJson(US_URL, "US feed"),
     fetchJson(GLOBAL_URL, "Global feed"),
+    fetchJson(DISCORDQUEST_API_URL, "discordquest.com feed"),
   ]);
 
   const usQuests =
@@ -149,7 +207,17 @@ async function main() {
     console.warn(`Global feed unavailable: ${globalResult.reason.message}`);
   }
 
-  if (!usQuests && !globalQuests) {
+  const regionalByCountry =
+    discordQuestResult.status === "fulfilled"
+      ? extractRegionalQuests(discordQuestResult.value, now)
+      : null;
+  if (discordQuestResult.status === "rejected") {
+    console.warn(
+      `discordquest.com feed unavailable: ${discordQuestResult.reason.message}`,
+    );
+  }
+
+  if (!usQuests && !globalQuests && !regionalByCountry) {
     const current = readCurrent();
     if (current?.countries) {
       console.warn("Both feeds unavailable; keeping existing quests.json.");
@@ -168,6 +236,36 @@ async function main() {
       flag: meta.flag,
       quests: code === "US" ? usQuests || [] : code === "GLOBAL" ? globalQuests || [] : [],
     };
+  }
+
+  if (regionalByCountry) {
+    // A quest the discordquest feed ties to a country wins over the
+    // GLOBAL bucket it may already sit in from the tracker feed.
+    const regionById = new Map();
+    for (const [code, quests] of regionalByCountry.entries()) {
+      if (code === "GLOBAL") continue;
+      for (const q of quests) regionById.set(q.id, code);
+    }
+    if (countries.GLOBAL) {
+      countries.GLOBAL.quests = countries.GLOBAL.quests.filter(
+        (q) => !regionById.has(q.id),
+      );
+    }
+    const placed = new Set();
+    for (const country of Object.values(countries)) {
+      for (const q of country.quests) placed.add(q.id);
+    }
+    for (const [code, quests] of regionalByCountry.entries()) {
+      if (!countries[code]) {
+        countries[code] = { name: code, flag: "🌐", quests: [] };
+      }
+      for (const q of quests) {
+        if (placed.has(q.id)) continue;
+        countries[code].quests.push(q);
+        placed.add(q.id);
+      }
+      countries[code].quests.sort((a, b) => a.name.localeCompare(b.name));
+    }
   }
 
   if (REGIONAL_API_URL) {
