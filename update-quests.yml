@@ -1,0 +1,46 @@
+name: Update regional quests feed
+
+on:
+  schedule:
+    # Every 6 hours (UTC)
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-quests
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Update quests.json
+        env:
+          # Optional: set a repo variable named QUESTS_SOURCE_URL
+          # (Settings -> Secrets and variables -> Actions -> Variables)
+          # pointing at a JSON source in the Awake schema.
+          QUESTS_SOURCE_URL: ${{ vars.QUESTS_SOURCE_URL }}
+        run: node scripts/update_quests.js
+
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- quests.json; then
+            echo "No changes to quests.json; nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add quests.json
+          git commit -m "chore: update regional quests feed"
+          git push
