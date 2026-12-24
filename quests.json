@@ -1,20 +1,422 @@
 {
-    "countries": {
-        "DE": {
-            "flag": "\ud83c\udde9\ud83c\uddea",
-            "name": "Germany",
-            "quests": []
+  "updatedAt": "2026-12-24T12:14:41.681Z",
+  "countries": {
+    "GLOBAL": {
+      "name": "Global",
+      "flag": "🌐",
+      "quests": [
+        {
+          "id": "1560148026796933240",
+          "name": "Be the Detective",
+          "type": "PLAY_ON_DESKTOP"
         },
-        "GB": {
-            "flag": "\ud83c\uddec\ud83c\udde7",
-            "name": "United Kingdom",
-            "quests": []
+        {
+          "id": "1570873904874917960",
+          "name": "Build a Bakery",
+          "type": "PLAY_ON_DESKTOP"
         },
-        "US": {
-            "flag": "\ud83c\uddfa\ud83c\uddf8",
-            "name": "United States",
-            "quests": []
+        {
+          "id": "1570872939480350801",
+          "name": "Build a Bakery",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1570873659835424850",
+          "name": "Build a Bakery",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1570873788747354204",
+          "name": "Build a Bakery",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1570874015545819318",
+          "name": "Build a Bakery",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1570873395866767361",
+          "name": "Build-A-Bakery",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1573024144541483188",
+          "name": "Capcom Collectibles",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1573024454643294419",
+          "name": "Capcom Holiday",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1581996394657488936",
+          "name": "Capcom Holiday Deals",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1580152409630441513",
+          "name": "Crossfire",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1580236881910694008",
+          "name": "Escape the Backrooms",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1582454187948638369",
+          "name": "EXODUS Demo",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1555627739224997999",
+          "name": "FanDuel Everywhere",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1555628323877421187",
+          "name": "FanDuel Everywhere",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1580750601606660189",
+          "name": "FanDuel Everywhere",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1580750189021626623",
+          "name": "FanDuel Everywhere",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1567922849824636928",
+          "name": "Gifts They'll Love",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1583236790637166622",
+          "name": "Grand Theft Auto VI: Out Now",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1552904833634275410",
+          "name": "Greatness is building",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1582404952922394685",
+          "name": "Hero Wars: Alliance Mobile",
+          "type": "WATCH_VIDEO_ON_MOBILE"
+        },
+        {
+          "id": "1554220099647438989",
+          "name": "Licántropo",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1579454049328037958",
+          "name": "Lost Order",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1557257703154262087",
+          "name": "Lumencia Academy",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1582655446982860811",
+          "name": "Monster Hunter Outlanders",
+          "type": "WATCH_VIDEO_ON_MOBILE"
+        },
+        {
+          "id": "1570507153083474083",
+          "name": "Netflix Holiday Catalog",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1570625271126818867",
+          "name": "Petit Planet Official Launch",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1585015849763479582",
+          "name": "Ragnarok Zero: Americas",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1583097137674068029",
+          "name": "Royal Kingdom",
+          "type": "WATCH_VIDEO_ON_MOBILE"
+        },
+        {
+          "id": "1560151142497779802",
+          "name": "Silver Palace Now Available",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1572739144407457895",
+          "name": "STALZONE",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1583156325255225344",
+          "name": "Supremacy: World War 3",
+          "type": "WATCH_VIDEO_ON_MOBILE"
+        },
+        {
+          "id": "1572634690114949191",
+          "name": "TED: The Animated Series",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1583360027899723968",
+          "name": "The Exorcist: Martyrs Trailer",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1582445002368356434",
+          "name": "The Exorcist: Martyrs: Trailer",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1552792451532587018",
+          "name": "Werwulf",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1557484045179428934",
+          "name": "Werwulf",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1557481546842112011",
+          "name": "Werwulf",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1552778618176806923",
+          "name": "Werwulf",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1554262431755272213",
+          "name": "Werwulf",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1554211211590238290",
+          "name": "Werwulf",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1572831154984190133",
+          "name": "Werwulf",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1554216000533041213",
+          "name": "WERWULF",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1554260155875459134",
+          "name": "WERWULF",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1554261273770725496",
+          "name": "WERWULF",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1557482550908289166",
+          "name": "WERWULF : LA BÊTE MAUDITE",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1553899592100085760",
+          "name": "Windows Power",
+          "type": "WATCH_VIDEO"
         }
+      ]
     },
-    "updatedAt": "2026-12-24T11:40:00.000Z"
+    "US": {
+      "name": "United States",
+      "flag": "🇺🇸",
+      "quests": [
+        {
+          "id": "1560194167760494653",
+          "name": "Anniversary | Claim over $150 in rewards",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1578221554142285997",
+          "name": "Artificial",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1570910455390666793",
+          "name": "Build a Bakery",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1580244351282585722",
+          "name": "Disney Dreamlight Valley",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1568025226791493682",
+          "name": "Domino's x Minecraft Dungeons II",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1582243620306690138",
+          "name": "Embers of Everbright",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1580336139208761425",
+          "name": "Filmed for IMAX",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1575022747086626938",
+          "name": "Genshin Impact Version 7.3",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1582590341968822314",
+          "name": "Get Mimino For Free",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1582400868802756688",
+          "name": "Invokers: Titan Legacy",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1578449295651119105",
+          "name": "Marvel Rivals New Vanguard Dracula",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1579392616506851368",
+          "name": "Marvel Rivals Path to Doomsday",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1579389936509919252",
+          "name": "Marvel Rivals S11.5 Play",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1577498535287333009",
+          "name": "Netflix Games | Party",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1579504872821362799",
+          "name": "Old School Runescape",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1572164075528388738",
+          "name": "Path of Exile 2",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1557221926944899082",
+          "name": "Petit Planet Official Launch",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1584628898098843690",
+          "name": "Ragnarok Zero: Americas",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1580666933488124146",
+          "name": "Sensei Pro and Rival Pro",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1580333474475409611",
+          "name": "STRANGER THAN HEAVEN Prologue Demo",
+          "type": "PLAY_ON_XBOX"
+        },
+        {
+          "id": "1582462618285645884",
+          "name": "STRANGER THAN HEAVEN Prologue Demo Trailer",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1582767855588610139",
+          "name": "Welcome to Motorfest!",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1582146967524614246",
+          "name": "World Reborn",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1582246558433542254",
+          "name": "Wuthering Waves Trailer",
+          "type": "WATCH_VIDEO"
+        }
+      ]
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
+      "quests": []
+    },
+    "DE": {
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "quests": []
+    },
+    "CA": {
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "quests": []
+    },
+    "FR": {
+      "name": "France",
+      "flag": "🇫🇷",
+      "quests": []
+    },
+    "ES": {
+      "name": "Spain",
+      "flag": "🇪🇸",
+      "quests": []
+    },
+    "IT": {
+      "name": "Italy",
+      "flag": "🇮🇹",
+      "quests": []
+    },
+    "PL": {
+      "name": "Poland",
+      "flag": "🇵🇱",
+      "quests": []
+    },
+    "ID": {
+      "name": "Indonesia",
+      "flag": "🇮🇩",
+      "quests": []
+    },
+    "MX": {
+      "name": "Mexico",
+      "flag": "🇲🇽",
+      "quests": []
+    },
+    "TH": {
+      "name": "Thailand",
+      "flag": "🇹🇭",
+      "quests": []
+    }
+  }
 }
