@@ -20,6 +20,14 @@
  * quests.json is kept as-is.
  *
  * Env overrides: QUESTS_US_URL, QUESTS_GLOBAL_URL.
+ *
+ * Optional multi-country hook: set REGIONAL_API_URL (repo variable) to an
+ * endpoint returning per-country quests in this shape:
+ *   { "countries": { "GB": { "quests": [ { "id": "...", "name": "...",
+ *     "type": "..." } ] }, ... } }
+ * Quests are merged into the matching country buckets (deduplicated by
+ * id). Unknown country codes are added with a generated name/flag.
+ * If unset or unreachable, the US + GLOBAL feeds keep working as-is.
  */
 "use strict";
 
@@ -30,6 +38,7 @@ const FILE = path.join(__dirname, "..", "quests.json");
 const US_URL =
   process.env.QUESTS_US_URL ||
   "https://raw.githubusercontent.com/ComunidadeEscoteiros/discord-api-tracker/refs/heads/main/user-quests-us.json";
+const REGIONAL_API_URL = process.env.REGIONAL_API_URL || "";
 const GLOBAL_URL =
   process.env.QUESTS_GLOBAL_URL ||
   "https://raw.githubusercontent.com/ComunidadeEscoteiros/discord-api-tracker/refs/heads/main/quest.json";
@@ -159,6 +168,43 @@ async function main() {
       flag: meta.flag,
       quests: code === "US" ? usQuests || [] : code === "GLOBAL" ? globalQuests || [] : [],
     };
+  }
+
+  if (REGIONAL_API_URL) {
+    try {
+      const regional = await fetchJson(REGIONAL_API_URL, "Regional API");
+      const regionalCountries =
+        regional?.countries && typeof regional.countries === "object"
+          ? regional.countries
+          : {};
+      for (const [rawCode, entry] of Object.entries(regionalCountries)) {
+        const code = String(rawCode).toUpperCase();
+        const quests = (Array.isArray(entry?.quests) ? entry.quests : [])
+          .filter((q) => q && q.id != null && String(q.id).trim())
+          .map((q) => ({
+            id: String(q.id).trim(),
+            name: String(q.name || "Untitled quest").trim(),
+            type: String(q.type || "").trim(),
+          }));
+        if (!countries[code]) {
+          countries[code] = {
+            name: String(entry?.name || code),
+            flag: String(entry?.flag || "🌐"),
+            quests: [],
+          };
+        }
+        const seen = new Set(countries[code].quests.map((q) => q.id));
+        for (const q of quests) {
+          if (!seen.has(q.id)) {
+            countries[code].quests.push(q);
+            seen.add(q.id);
+          }
+        }
+        countries[code].quests.sort((a, b) => a.name.localeCompare(b.name));
+      }
+    } catch (err) {
+      console.warn(`Regional API unavailable: ${err.message}`);
+    }
   }
 
   const current = readCurrent();
