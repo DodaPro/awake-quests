@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T12:43:58.448Z",
+  "updatedAt": "2026-12-24T18:36:16.198Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -168,6 +168,11 @@
         {
           "id": "1582445002368356434",
           "name": "The Exorcist: Martyrs: Trailer",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1571943906050969661",
+          "name": "VRChat x bbno$ NYE",
           "type": "WATCH_VIDEO"
         },
         {
