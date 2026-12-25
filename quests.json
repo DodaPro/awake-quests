@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T18:36:16.198Z",
+  "updatedAt": "2026-12-25T05:34:55.945Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -91,6 +91,16 @@
           "type": "WATCH_VIDEO"
         },
         {
+          "id": "1555630927605145702",
+          "name": "FanDuel Everywhere",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1555630408081735821",
+          "name": "FanDuel Everywhere",
+          "type": "WATCH_VIDEO"
+        },
+        {
           "id": "1554250694930858026",
           "name": "Fios Fast Flight",
           "type": "ACHIEVEMENT_IN_ACTIVITY"
@@ -168,11 +178,6 @@
         {
           "id": "1582445002368356434",
           "name": "The Exorcist: Martyrs: Trailer",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1571943906050969661",
-          "name": "VRChat x bbno$ NYE",
           "type": "WATCH_VIDEO"
         },
         {
@@ -320,6 +325,11 @@
           "id": "1223393873447878656",
           "name": "Tiered Rewards V2",
           "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1571943906050969661",
+          "name": "VRChat x bbno$ NYE",
+          "type": "WATCH_VIDEO"
         },
         {
           "id": "1582767855588610139",
