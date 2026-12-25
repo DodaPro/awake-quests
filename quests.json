@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T05:34:55.945Z",
+  "updatedAt": "2026-12-25T13:28:32.193Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -108,11 +108,6 @@
         {
           "id": "1567922849824636928",
           "name": "Gifts They'll Love",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1583236790637166622",
-          "name": "Grand Theft Auto VI: Out Now",
           "type": "WATCH_VIDEO"
         },
         {
