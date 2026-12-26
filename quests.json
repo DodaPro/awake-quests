@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:46:35.833Z",
+  "updatedAt": "2026-12-26T21:37:48.477Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -304,6 +304,11 @@
         {
           "id": "1571943906050969661",
           "name": "VRChat x bbno$ NYE",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1582773068340666532",
+          "name": "Welcome to Motorfest!",
           "type": "WATCH_VIDEO"
         },
         {
