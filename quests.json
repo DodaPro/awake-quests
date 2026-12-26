@@ -1,15 +1,10 @@
 {
-  "updatedAt": "2026-12-25T22:41:10.831Z",
+  "updatedAt": "2026-12-26T05:30:09.428Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
       "flag": "🌐",
       "quests": [
-        {
-          "id": "1578221554142285997",
-          "name": "Artificial",
-          "type": "WATCH_VIDEO"
-        },
         {
           "id": "1560148026796933240",
           "name": "Be the Detective",
@@ -66,11 +61,6 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1568025226791493682",
-          "name": "Domino's x Minecraft Dungeons II",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1580236881910694008",
           "name": "Escape the Backrooms",
           "type": "PLAY_ON_DESKTOP"
@@ -111,11 +101,6 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1580336139208761425",
-          "name": "Filmed for IMAX",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1583082404007121036",
           "name": "FINAL FANTASY XIV",
           "type": "WATCH_VIDEO"
@@ -124,11 +109,6 @@
           "id": "1554250694930858026",
           "name": "Fios Fast Flight",
           "type": "ACHIEVEMENT_IN_ACTIVITY"
-        },
-        {
-          "id": "1567922849824636928",
-          "name": "Gifts They'll Love",
-          "type": "WATCH_VIDEO"
         },
         {
           "id": "1582404952922394685",
@@ -154,11 +134,6 @@
           "id": "1570507153083474083",
           "name": "Netflix Holiday Catalog",
           "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1579504872821362799",
-          "name": "Old School Runescape",
-          "type": "PLAY_ON_DESKTOP"
         },
         {
           "id": "1570625271126818867",
@@ -227,6 +202,11 @@
       "flag": "🇺🇸",
       "quests": [
         {
+          "id": "1578221554142285997",
+          "name": "Artificial",
+          "type": "WATCH_VIDEO"
+        },
+        {
           "id": "1560194167760494653",
           "name": "Beyond | Jiangnan Expansion",
           "type": "PLAY_ON_DESKTOP"
@@ -242,9 +222,19 @@
           "type": "WATCH_VIDEO"
         },
         {
+          "id": "1568025226791493682",
+          "name": "Domino's x Minecraft Dungeons II",
+          "type": "WATCH_VIDEO"
+        },
+        {
           "id": "1582243620306690138",
           "name": "Embers of Everbright",
           "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1580336139208761425",
+          "name": "Filmed for IMAX",
+          "type": "WATCH_VIDEO"
         },
         {
           "id": "1575022747086626938",
@@ -287,8 +277,8 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1572164075528388738",
-          "name": "Path of Exile 2",
+          "id": "1579504872821362799",
+          "name": "Old School Runescape",
           "type": "PLAY_ON_DESKTOP"
         },
         {
@@ -329,11 +319,6 @@
         {
           "id": "1571943906050969661",
           "name": "VRChat x bbno$ NYE",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1582767855588610139",
-          "name": "Welcome to Motorfest!",
           "type": "WATCH_VIDEO"
         },
         {
