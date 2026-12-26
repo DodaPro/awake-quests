@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:30:09.428Z",
+  "updatedAt": "2026-12-26T12:46:35.833Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -56,11 +56,6 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1580152409630441513",
-          "name": "Crossfire",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1580236881910694008",
           "name": "Escape the Backrooms",
           "type": "PLAY_ON_DESKTOP"
@@ -87,16 +82,6 @@
         },
         {
           "id": "1580750189021626623",
-          "name": "FanDuel Everywhere",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1555630927605145702",
-          "name": "FanDuel Everywhere",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1555630408081735821",
           "name": "FanDuel Everywhere",
           "type": "WATCH_VIDEO"
         },
@@ -272,8 +257,8 @@
           "type": "PLAY_ON_DESKTOP"
         },
         {
-          "id": "1577498535287333009",
-          "name": "Netflix Games | Party",
+          "id": "1577499624099545128",
+          "name": "Netflix | Party Games",
           "type": "WATCH_VIDEO"
         },
         {
