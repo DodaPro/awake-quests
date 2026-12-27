@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:37:48.477Z",
+  "updatedAt": "2026-12-27T22:02:02.360Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -230,6 +230,11 @@
           "id": "1582590341968822314",
           "name": "Get Mimino For Free",
           "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1580662862848725113",
+          "name": "Great Ideas Start on Mac",
+          "type": "WATCH_VIDEO"
         },
         {
           "id": "1552904833634275410",
