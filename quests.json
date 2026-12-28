@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:02:02.360Z",
+  "updatedAt": "2026-12-28T05:49:55.079Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -8,36 +8,6 @@
         {
           "id": "1560148026796933240",
           "name": "Be the Detective",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
-          "id": "1570873904874917960",
-          "name": "Build a Bakery",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
-          "id": "1570872939480350801",
-          "name": "Build a Bakery",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
-          "id": "1570873659835424850",
-          "name": "Build a Bakery",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
-          "id": "1570873788747354204",
-          "name": "Build a Bakery",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
-          "id": "1570874015545819318",
-          "name": "Build a Bakery",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
-          "id": "1570873395866767361",
-          "name": "Build-A-Bakery",
           "type": "PLAY_ON_DESKTOP"
         },
         {
@@ -131,29 +101,14 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1583097137674068029",
-          "name": "Royal Kingdom",
-          "type": "WATCH_VIDEO_ON_MOBILE"
-        },
-        {
           "id": "1560151142497779802",
           "name": "Silver Palace Now Available",
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1572739144407457895",
-          "name": "STALZONE",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
           "id": "1583156325255225344",
           "name": "Supremacy: World War 3",
           "type": "WATCH_VIDEO_ON_MOBILE"
-        },
-        {
-          "id": "1572634690114949191",
-          "name": "TED: The Animated Series",
-          "type": "WATCH_VIDEO"
         },
         {
           "id": "1582445002368356434",
@@ -174,6 +129,11 @@
           "id": "1557482550908289166",
           "name": "WERWULF : LA BÊTE MAUDITE",
           "type": "ACHIEVEMENT_IN_ACTIVITY"
+        },
+        {
+          "id": "1557483117667950642",
+          "name": "WERWULF : LA BÊTE MAUDITE",
+          "type": "WATCH_VIDEO"
         },
         {
           "id": "1553899592100085760",
@@ -197,18 +157,8 @@
           "type": "PLAY_ON_DESKTOP"
         },
         {
-          "id": "1570910455390666793",
-          "name": "Build a Bakery",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
           "id": "1580244351282585722",
           "name": "Disney Dreamlight Valley",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1568025226791493682",
-          "name": "Domino's x Minecraft Dungeons II",
           "type": "WATCH_VIDEO"
         },
         {
@@ -348,6 +298,11 @@
       "name": "Germany",
       "flag": "🇩🇪",
       "quests": [
+        {
+          "id": "1554217495173271572",
+          "name": "WERWULF",
+          "type": "WATCH_VIDEO"
+        },
         {
           "id": "1554216000533041213",
           "name": "WERWULF",
