@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:49:55.079Z",
+  "updatedAt": "2026-12-28T16:08:12.775Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -66,6 +66,11 @@
           "type": "ACHIEVEMENT_IN_ACTIVITY"
         },
         {
+          "id": "1582486413839048846",
+          "name": "Grand Theft Auto VI: Out Now",
+          "type": "WATCH_VIDEO"
+        },
+        {
           "id": "1582404952922394685",
           "name": "Hero Wars: Alliance Mobile",
           "type": "WATCH_VIDEO_ON_MOBILE"
@@ -84,11 +89,6 @@
           "id": "1582655446982860811",
           "name": "Monster Hunter Outlanders",
           "type": "WATCH_VIDEO_ON_MOBILE"
-        },
-        {
-          "id": "1570507153083474083",
-          "name": "Netflix Holiday Catalog",
-          "type": "WATCH_VIDEO"
         },
         {
           "id": "1570625271126818867",
