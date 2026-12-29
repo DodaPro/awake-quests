@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:42:13.005Z",
+  "updatedAt": "2026-12-29T23:21:59.331Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -124,6 +124,11 @@
           "id": "1582655446982860811",
           "name": "Monster Hunter Outlanders",
           "type": "WATCH_VIDEO_ON_MOBILE"
+        },
+        {
+          "id": "1587542138407616707",
+          "name": "Netflix | What Next?",
+          "type": "WATCH_VIDEO"
         },
         {
           "id": "1570625271126818867",
