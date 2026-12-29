@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:08:12.775Z",
+  "updatedAt": "2026-12-29T01:42:13.005Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -8,6 +8,11 @@
         {
           "id": "1560148026796933240",
           "name": "Be the Detective",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1570909025133006999",
+          "name": "Berpakaian untuk Memukau",
           "type": "PLAY_ON_DESKTOP"
         },
         {
@@ -24,6 +29,21 @@
           "id": "1581996394657488936",
           "name": "Capcom Holiday Deals",
           "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1580152409630441513",
+          "name": "Crossfire",
+          "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1570908192463130645",
+          "name": "Dress to Impress",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1570907955723894947",
+          "name": "Dress To Impress",
+          "type": "PLAY_ON_DESKTOP"
         },
         {
           "id": "1580236881910694008",
@@ -76,6 +96,11 @@
           "type": "WATCH_VIDEO_ON_MOBILE"
         },
         {
+          "id": "1584688723667194107",
+          "name": "KARŌSHI Trailer",
+          "type": "WATCH_VIDEO"
+        },
+        {
           "id": "1579454049328037958",
           "name": "Lost Order",
           "type": "WATCH_VIDEO"
@@ -84,6 +109,16 @@
           "id": "1557257703154262087",
           "name": "Lumencia Academy",
           "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1574571854675447808",
+          "name": "MONOPOLY GO!",
+          "type": "WATCH_VIDEO_ON_MOBILE"
+        },
+        {
+          "id": "1574931205567029269",
+          "name": "MONOPOLY GO!",
+          "type": "WATCH_VIDEO_ON_MOBILE"
         },
         {
           "id": "1582655446982860811",
@@ -101,6 +136,11 @@
           "type": "WATCH_VIDEO"
         },
         {
+          "id": "1583097271661105204",
+          "name": "Royal Kingdom",
+          "type": "WATCH_VIDEO_ON_MOBILE"
+        },
+        {
           "id": "1560151142497779802",
           "name": "Silver Palace Now Available",
           "type": "WATCH_VIDEO"
@@ -114,6 +154,16 @@
           "id": "1582445002368356434",
           "name": "The Exorcist: Martyrs: Trailer",
           "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1570908631640186951",
+          "name": "Ubierz się, aby zrobić wrażenie",
+          "type": "PLAY_ON_DESKTOP"
+        },
+        {
+          "id": "1570908893507358884",
+          "name": "Vestirse para impresionar",
+          "type": "PLAY_ON_DESKTOP"
         },
         {
           "id": "1552792451532587018",
@@ -162,14 +212,19 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1582243620306690138",
-          "name": "Embers of Everbright",
+          "id": "1570910809524142101",
+          "name": "Dress to Impress",
           "type": "PLAY_ON_DESKTOP"
         },
         {
-          "id": "1580336139208761425",
-          "name": "Filmed for IMAX",
+          "id": "1581046306967920793",
+          "name": "Dress to Impress",
           "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1582243620306690138",
+          "name": "Embers of Everbright",
+          "type": "PLAY_ON_DESKTOP"
         },
         {
           "id": "1575022747086626938",
@@ -320,14 +375,14 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1572831154984190133",
-          "name": "Werwulf",
-          "type": "ACHIEVEMENT_IN_ACTIVITY"
-        },
-        {
           "id": "1557484045179428934",
           "name": "Werwulf",
           "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1572831154984190133",
+          "name": "Werwulf",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
         }
       ]
     },
@@ -341,6 +396,11 @@
       "flag": "🇪🇸",
       "quests": [
         {
+          "id": "1554222331939786832",
+          "name": "Licántropo",
+          "type": "WATCH_VIDEO"
+        },
+        {
           "id": "1554220099647438989",
           "name": "Licántropo",
           "type": "ACHIEVEMENT_IN_ACTIVITY"
@@ -352,14 +412,14 @@
       "flag": "🇮🇹",
       "quests": [
         {
-          "id": "1554262431755272213",
-          "name": "Werwulf",
-          "type": "ACHIEVEMENT_IN_ACTIVITY"
-        },
-        {
           "id": "1557481546842112011",
           "name": "Werwulf",
           "type": "WATCH_VIDEO"
+        },
+        {
+          "id": "1554262431755272213",
+          "name": "Werwulf",
+          "type": "ACHIEVEMENT_IN_ACTIVITY"
         }
       ]
     },
@@ -392,7 +452,35 @@
     "TH": {
       "name": "Thailand",
       "flag": "🇹🇭",
-      "quests": []
+      "quests": [
+        {
+          "id": "1570909164467654798",
+          "name": "แต่งตัวให้ประทับใจ",
+          "type": "PLAY_ON_DESKTOP"
+        }
+      ]
+    },
+    "JP": {
+      "name": "JP",
+      "flag": "🌐",
+      "quests": [
+        {
+          "id": "1578201686810300507",
+          "name": "ドレス・トゥ・インプレス",
+          "type": "PLAY_ON_DESKTOP"
+        }
+      ]
+    },
+    "KR": {
+      "name": "KR",
+      "flag": "🌐",
+      "quests": [
+        {
+          "id": "1578201948015042753",
+          "name": "패션 리더 도전하기",
+          "type": "PLAY_ON_DESKTOP"
+        }
+      ]
     }
   }
 }
