@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:58:21.549Z",
+  "updatedAt": "2026-12-30T23:37:46.755Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -111,6 +111,11 @@
           "type": "WATCH_VIDEO"
         },
         {
+          "id": "1585036887645491455",
+          "name": "MONOPOLY GO!",
+          "type": "WATCH_VIDEO_ON_MOBILE"
+        },
+        {
           "id": "1582655446982860811",
           "name": "Monster Hunter Outlanders",
           "type": "WATCH_VIDEO_ON_MOBILE"
@@ -219,11 +224,6 @@
         {
           "id": "1582243620306690138",
           "name": "Embers of Everbright",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
-          "id": "1575022747086626938",
-          "name": "Genshin Impact Version 7.3",
           "type": "PLAY_ON_DESKTOP"
         },
         {
