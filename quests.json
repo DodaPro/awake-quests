@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:21:59.331Z",
+  "updatedAt": "2026-12-30T05:52:44.208Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -112,11 +112,6 @@
         },
         {
           "id": "1574571854675447808",
-          "name": "MONOPOLY GO!",
-          "type": "WATCH_VIDEO_ON_MOBILE"
-        },
-        {
-          "id": "1574931205567029269",
           "name": "MONOPOLY GO!",
           "type": "WATCH_VIDEO_ON_MOBILE"
         },
