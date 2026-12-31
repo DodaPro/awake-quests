@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:54:39.327Z",
+  "updatedAt": "2026-12-31T23:22:32.862Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -86,18 +86,8 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1582404952922394685",
-          "name": "Hero Wars: Alliance Mobile",
-          "type": "WATCH_VIDEO_ON_MOBILE"
-        },
-        {
           "id": "1584688723667194107",
           "name": "KARŌSHI Trailer",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1579454049328037958",
-          "name": "Lost Order",
           "type": "WATCH_VIDEO"
         },
         {
