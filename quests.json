@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:37:46.755Z",
+  "updatedAt": "2026-12-31T05:54:39.327Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -43,11 +43,6 @@
         {
           "id": "1570907955723894947",
           "name": "Dress To Impress",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
-          "id": "1580236881910694008",
-          "name": "Escape the Backrooms",
           "type": "PLAY_ON_DESKTOP"
         },
         {
@@ -113,11 +108,6 @@
         {
           "id": "1585036887645491455",
           "name": "MONOPOLY GO!",
-          "type": "WATCH_VIDEO_ON_MOBILE"
-        },
-        {
-          "id": "1582655446982860811",
-          "name": "Monster Hunter Outlanders",
           "type": "WATCH_VIDEO_ON_MOBILE"
         },
         {
@@ -207,11 +197,6 @@
           "type": "PLAY_ON_DESKTOP"
         },
         {
-          "id": "1580244351282585722",
-          "name": "Disney Dreamlight Valley",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1570910809524142101",
           "name": "Dress to Impress",
           "type": "PLAY_ON_DESKTOP"
@@ -224,11 +209,6 @@
         {
           "id": "1582243620306690138",
           "name": "Embers of Everbright",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
-          "id": "1582590341968822314",
-          "name": "Get Mimino For Free",
           "type": "PLAY_ON_DESKTOP"
         },
         {
