@@ -1,15 +1,10 @@
 {
-  "updatedAt": "2026-12-31T23:22:32.862Z",
+  "updatedAt": "2027-01-01T06:20:14.703Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
       "flag": "🌐",
       "quests": [
-        {
-          "id": "1560148026796933240",
-          "name": "Be the Detective",
-          "type": "PLAY_ON_DESKTOP"
-        },
         {
           "id": "1570909025133006999",
           "name": "Berpakaian untuk Memukau",
@@ -46,11 +41,6 @@
           "type": "PLAY_ON_DESKTOP"
         },
         {
-          "id": "1582454187948638369",
-          "name": "EXODUS Demo",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
           "id": "1555627739224997999",
           "name": "FanDuel Everywhere",
           "type": "WATCH_VIDEO"
@@ -61,24 +51,9 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1580750601606660189",
-          "name": "FanDuel Everywhere",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1580750189021626623",
-          "name": "FanDuel Everywhere",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1583082404007121036",
           "name": "FINAL FANTASY XIV",
           "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1554250694930858026",
-          "name": "Fios Fast Flight",
-          "type": "ACHIEVEMENT_IN_ACTIVITY"
         },
         {
           "id": "1582486413839048846",
@@ -106,11 +81,6 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1570625271126818867",
-          "name": "Petit Planet Official Launch",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1585015849763479582",
           "name": "Ragnarok Zero: Americas",
           "type": "WATCH_VIDEO"
@@ -118,16 +88,6 @@
         {
           "id": "1583097271661105204",
           "name": "Royal Kingdom",
-          "type": "WATCH_VIDEO_ON_MOBILE"
-        },
-        {
-          "id": "1560151142497779802",
-          "name": "Silver Palace Now Available",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1583156325255225344",
-          "name": "Supremacy: World War 3",
           "type": "WATCH_VIDEO_ON_MOBILE"
         },
         {
@@ -164,11 +124,6 @@
           "id": "1557483117667950642",
           "name": "WERWULF : LA BÊTE MAUDITE",
           "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1553899592100085760",
-          "name": "Windows Power",
-          "type": "WATCH_VIDEO"
         }
       ]
     },
@@ -197,11 +152,6 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1582243620306690138",
-          "name": "Embers of Everbright",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
           "id": "1580662862848725113",
           "name": "Great Ideas Start on Mac",
           "type": "WATCH_VIDEO"
@@ -212,48 +162,13 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1582400868802756688",
-          "name": "Invokers: Titan Legacy",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
-          "id": "1578449295651119105",
-          "name": "Marvel Rivals New Vanguard Dracula",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1579392616506851368",
-          "name": "Marvel Rivals Path to Doomsday",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1579389936509919252",
-          "name": "Marvel Rivals S11.5 Play",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
           "id": "1577499624099545128",
           "name": "Netflix | Party Games",
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1579504872821362799",
-          "name": "Old School Runescape",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
-          "id": "1557221926944899082",
-          "name": "Petit Planet Official Launch",
-          "type": "PLAY_ON_DESKTOP"
-        },
-        {
           "id": "1584628898098843690",
           "name": "Ragnarok Zero: Americas",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1580666933488124146",
-          "name": "Sensei Pro and Rival Pro",
           "type": "WATCH_VIDEO"
         },
         {
@@ -262,38 +177,13 @@
           "type": "STREAM_ON_DESKTOP"
         },
         {
-          "id": "1580333474475409611",
-          "name": "STRANGER THAN HEAVEN Prologue Demo",
-          "type": "PLAY_ON_XBOX"
-        },
-        {
-          "id": "1582462618285645884",
-          "name": "STRANGER THAN HEAVEN Prologue Demo Trailer",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1223393873447878656",
           "name": "Tiered Rewards V2",
           "type": "PLAY_ON_DESKTOP"
         },
         {
-          "id": "1571943906050969661",
-          "name": "VRChat x bbno$ NYE",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1582773068340666532",
           "name": "Welcome to Motorfest!",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1582146967524614246",
-          "name": "World Reborn",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1582246558433542254",
-          "name": "Wuthering Waves Trailer",
           "type": "WATCH_VIDEO"
         }
       ]
