@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:20:14.703Z",
+  "updatedAt": "2027-01-01T19:41:56.897Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -26,11 +26,6 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1580152409630441513",
-          "name": "Crossfire",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1570908192463130645",
           "name": "Dress to Impress",
           "type": "PLAY_ON_DESKTOP"
@@ -41,12 +36,12 @@
           "type": "PLAY_ON_DESKTOP"
         },
         {
-          "id": "1555627739224997999",
+          "id": "1565842233448472697",
           "name": "FanDuel Everywhere",
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1555628323877421187",
+          "id": "1565840702787686421",
           "name": "FanDuel Everywhere",
           "type": "WATCH_VIDEO"
         },
@@ -66,19 +61,9 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1557257703154262087",
-          "name": "Lumencia Academy",
-          "type": "WATCH_VIDEO"
-        },
-        {
           "id": "1585036887645491455",
           "name": "MONOPOLY GO!",
           "type": "WATCH_VIDEO_ON_MOBILE"
-        },
-        {
-          "id": "1587542138407616707",
-          "name": "Netflix | What Next?",
-          "type": "WATCH_VIDEO"
         },
         {
           "id": "1585015849763479582",
@@ -89,11 +74,6 @@
           "id": "1583097271661105204",
           "name": "Royal Kingdom",
           "type": "WATCH_VIDEO_ON_MOBILE"
-        },
-        {
-          "id": "1582445002368356434",
-          "name": "The Exorcist: Martyrs: Trailer",
-          "type": "WATCH_VIDEO"
         },
         {
           "id": "1570908631640186951",
@@ -137,7 +117,7 @@
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1560194167760494653",
+          "id": "1585494720946376846",
           "name": "Beyond | Jiangnan Expansion",
           "type": "PLAY_ON_DESKTOP"
         },
@@ -154,16 +134,6 @@
         {
           "id": "1580662862848725113",
           "name": "Great Ideas Start on Mac",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1552904833634275410",
-          "name": "Greatness is building",
-          "type": "WATCH_VIDEO"
-        },
-        {
-          "id": "1577499624099545128",
-          "name": "Netflix | Party Games",
           "type": "WATCH_VIDEO"
         },
         {
@@ -224,11 +194,6 @@
       "name": "Canada",
       "flag": "🇨🇦",
       "quests": [
-        {
-          "id": "1583360027899723968",
-          "name": "The Exorcist: Martyrs Trailer",
-          "type": "WATCH_VIDEO"
-        },
         {
           "id": "1557484045179428934",
           "name": "Werwulf",
