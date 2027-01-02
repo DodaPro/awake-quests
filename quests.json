@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T19:41:56.897Z",
+  "updatedAt": "2027-01-02T05:44:46.425Z",
   "countries": {
     "GLOBAL": {
       "name": "Global",
@@ -36,12 +36,12 @@
           "type": "PLAY_ON_DESKTOP"
         },
         {
-          "id": "1565842233448472697",
+          "id": "1565840702787686421",
           "name": "FanDuel Everywhere",
           "type": "WATCH_VIDEO"
         },
         {
-          "id": "1565840702787686421",
+          "id": "1565842233448472697",
           "name": "FanDuel Everywhere",
           "type": "WATCH_VIDEO"
         },
